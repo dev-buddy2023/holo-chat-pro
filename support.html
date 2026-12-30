@@ -138,19 +138,25 @@
 
   <!-- What's New -->
   <section id="whats-new">
-    <h2 class="en-text">🆕 What's New in v1.1.2</h2>
-    <h2 class="zh-text" style="display:none">🆕 v1.1.2 更新内容</h2>
+    <h2 class="en-text">🆕 What's New in v1.2.0</h2>
+    <h2 class="zh-text" style="display:none">🆕 v1.2.0 更新内容</h2>
 
     <div class="faq-item">
       <strong class="en-text">New Features</strong>
       <strong class="zh-text" style="display:none">新功能</strong>
       <ul>
-        <li class="en-text">Pattern backgrounds for project views, customizable settings panel patterns, and toggleable background patterns — pick the look that fits your style</li>
-        <li class="zh-text" style="display:none">项目视图背景图案、可自定义的设置面板图案、可切换的背景图案——随心选择适合您的风格</li>
-        <li class="en-text">New permission service and hub view for managing app permissions</li>
-        <li class="zh-text" style="display:none">新增权限服务与中心视图，集中管理应用权限</li>
-        <li class="en-text">Improved OCR with the Paddle OCR engine for faster, more accurate on-device document scanning</li>
-        <li class="zh-text" style="display:none">改进 OCR，内置 Paddle OCR 引擎，设备端文档扫描更快更准确</li>
+        <li class="en-text">Track map colors: color imported routes by speed, altitude or time, with speed classes (walking, car, train, plane) and a legend. Filter trips to a chosen year, and view imported routes and waypoints on the web page with tracker accuracy data preserved</li>
+        <li class="zh-text" style="display:none">轨迹地图配色：可按速度、海拔或时间给导入的路线着色，提供步行、汽车、火车、飞机的速度分级与图例。可按年份筛选行程，并在网页上查看导入的路线和路点，同时保留轨迹精度数据</li>
+        <li class="en-text">Mini-app folders: group home mini-apps into nested folders, drag to reorder, and reset to default with confirmation. Assistant questions open half-height — swipe down to minimize and answer later. Long pasted text shows a preview card with the first lines; tap for the full text</li>
+        <li class="zh-text" style="display:none">小程序文件夹：可将主屏幕小程序归入嵌套文件夹、拖动排序，并可确认后恢复默认。AI 提问面板改为半高显示——下滑即可最小化并稍后回答。粘贴长文本时显示含前几行的预览卡片，点按查看全文</li>
+        <li class="en-text">Save a system prompt as a template. A shortcut library runs shortcuts in the app, saves them by name, and lets the assistant pick the right one</li>
+        <li class="zh-text" style="display:none">可将系统提示词保存为模板。快捷指令库可在应用内运行快捷指令、按名称保存，并让 AI 选择合适的指令</li>
+        <li class="en-text">Profiles: a zero-data-retention switch for supported services, optional advanced sampling (top-p, top-k and penalties), and a profile history that records every change for review without storing keys</li>
+        <li class="zh-text" style="display:none">配置档案：为支持的服务提供零数据保留开关、可选的高级采样参数（top-p、top-k 及惩罚项），以及记录每次更改以便查看的历史记录，且不会存储密钥</li>
+        <li class="en-text">Map: place search with suggestions, street view, search history, navigation from results, and standard, hybrid or satellite base maps. HTML previews gain back and forward buttons, including for JavaScript-only paging</li>
+        <li class="zh-text" style="display:none">地图：新增带建议的地点搜索、街景、搜索历史、从结果发起导航，以及标准、混合或卫星底图。HTML 预览新增后退和前进按钮，也支持仅靠 JavaScript 分页的页面</li>
+        <li class="en-text">Settings: image, upscale, video and music backends appear as four compact rows, each opening a selection page. Skill copy previews changes before copying and keeps both copies when names clash</li>
+        <li class="zh-text" style="display:none">设置：图片、放大、视频和音乐后端以四个紧凑行显示，各自打开选择页面。复制技能前可预览改动，名称冲突时保留两份副本</li>
       </ul>
     </div>
 
@@ -158,14 +164,17 @@
       <strong class="en-text">Improvements</strong>
       <strong class="zh-text" style="display:none">优化改进</strong>
       <ul>
-        <li class="en-text">Standardized typography across all list views and uniform spacing in vertical layouts for a cleaner interface</li>
-        <li class="zh-text" style="display:none">统一所有列表视图的排版，垂直布局间距统一，界面更简洁</li>
-        <li class="en-text">Redesigned menu-style pattern selector for easier browsing</li>
-        <li class="zh-text" style="display:none">图案选择器改为菜单式界面，浏览更方便</li>
-        <li class="en-text">Faster rendering and smoother scrolling, optimized persistence calls for quicker save and load</li>
-        <li class="zh-text" style="display:none">渲染更快速、滚动更流畅，优化持久化调用，保存与加载更快</li>
-        <li class="en-text">Improved thumbnail preview handling</li>
-        <li class="zh-text" style="display:none">改进缩略图预览处理</li>
+        <li class="en-text">Cleaner token-usage charts, Mermaid diagrams rendering offline, folder icons that preview their contents, one consistent audio mini player, a clear notice for oversized attachments, an offline browser terminal, and web map points that line up with the base map</li>
+        <li class="zh-text" style="display:none">Token 用量图表更清晰、Mermaid 图表离线渲染、文件夹图标可预览内容、统一的音频迷你播放器、超大附件有明确提示、浏览器终端可离线使用，网页地图点与底图对齐</li>
+      </ul>
+    </div>
+
+    <div class="faq-item">
+      <strong class="en-text">Fixes</strong>
+      <strong class="zh-text" style="display:none">问题修复</strong>
+      <ul>
+        <li class="en-text">Conversation search no longer freezes the app; search jumps no longer spin forever and the banner is readable; Excel files show their real text; inline HTML previews no longer open blank. Terminal select, copy and paste use a bar that adapts to your language, selections stay in place while output streams, and iPad external-keyboard fixes cover keyboard overlap, menus, Wubi input and automatic focus, with labels no longer truncated. Device sync handles special characters in names, empty files no longer conflict, and desktop sync no longer stalls. Health gets more data types and daily breakdowns, VPN detection shows a one-time notice that can be turned off, and the global map opens correctly from the widget and links</li>
+        <li class="zh-text" style="display:none">对话搜索不再卡死；搜索跳转不再一直转圈，横幅可读；Excel 文件显示真实文本；内嵌 HTML 预览不再空白。终端的选择、复制、粘贴栏随语言适配，输出流式刷新时选区保持不动；修复 iPad 外接键盘的重叠、菜单、五笔输入与自动聚焦问题，标签不再被截断。设备同步支持名称中的特殊字符、空文件不再冲突、桌面端同步不再卡住。健康数据支持更多类型并新增每日汇总；VPN 检测弹出的一次性提示可关闭；全局地图可从小组件和链接正确打开</li>
       </ul>
     </div>
   </section>
@@ -174,8 +183,228 @@
   <section id="version-history">
     <h2 class="en-text">📅 Version History</h2>
     <h2 class="zh-text" style="display:none">📅 版本历史</h2>
-    <p class="en-text">From the first release to v1.1.2 — here's everything we've shipped.</p>
-    <p class="zh-text" style="display:none">从首次发布到 v1.1.2——我们发布过的全部更新内容。</p>
+    <p class="en-text">From the first release to v1.2.0 — here's everything we've shipped.</p>
+    <p class="zh-text" style="display:none">从首次发布到 v1.2.0——我们发布过的全部更新内容。</p>
+
+    <div class="faq-item">
+      <strong class="en-text">v1.2.0 — Dec 20, 2026</strong>
+      <strong class="zh-text" style="display:none">v1.2.0 — 2026年12月20日</strong>
+      <strong class="en-text" style="font-size:13px; color:var(--accent); margin-top:8px;">New Features</strong>
+      <strong class="zh-text" style="display:none; font-size:13px; color:var(--accent); margin-top:8px;">新功能</strong>
+      <ul>
+        <li class="en-text">Track map colors: color imported routes by speed, altitude or time, with speed classes (walking, car, train, plane) and a legend. Filter trips to a chosen year, and view imported routes and waypoints on the web page with tracker accuracy data preserved</li>
+        <li class="zh-text" style="display:none">轨迹地图配色：可按速度、海拔或时间给导入的路线着色，提供步行、汽车、火车、飞机的速度分级与图例。可按年份筛选行程，并在网页上查看导入的路线和路点，同时保留轨迹精度数据</li>
+        <li class="en-text">Mini-app folders: group home mini-apps into nested folders, drag to reorder, and reset to default with confirmation. Assistant questions open half-height — swipe down to minimize and answer later. Long pasted text shows a preview card with the first lines; tap for the full text</li>
+        <li class="zh-text" style="display:none">小程序文件夹：可将主屏幕小程序归入嵌套文件夹、拖动排序，并可确认后恢复默认。AI 提问面板改为半高显示——下滑即可最小化并稍后回答。粘贴长文本时显示含前几行的预览卡片，点按查看全文</li>
+        <li class="en-text">Save a system prompt as a template. A shortcut library runs shortcuts in the app, saves them by name, and lets the assistant pick the right one</li>
+        <li class="zh-text" style="display:none">可将系统提示词保存为模板。快捷指令库可在应用内运行快捷指令、按名称保存，并让 AI 选择合适的指令</li>
+        <li class="en-text">Profiles: a zero-data-retention switch for supported services, optional advanced sampling (top-p, top-k and penalties), and a profile history that records every change for review without storing keys</li>
+        <li class="zh-text" style="display:none">配置档案：为支持的服务提供零数据保留开关、可选的高级采样参数（top-p、top-k 及惩罚项），以及记录每次更改以便查看的历史记录，且不会存储密钥</li>
+        <li class="en-text">Map: place search with suggestions, street view, search history, navigation from results, and standard, hybrid or satellite base maps. HTML previews gain back and forward buttons, including for JavaScript-only paging</li>
+        <li class="zh-text" style="display:none">地图：新增带建议的地点搜索、街景、搜索历史、从结果发起导航，以及标准、混合或卫星底图。HTML 预览新增后退和前进按钮，也支持仅靠 JavaScript 分页的页面</li>
+        <li class="en-text">Settings: image, upscale, video and music backends appear as four compact rows, each opening a selection page. Skill copy previews changes before copying and keeps both copies when names clash</li>
+        <li class="zh-text" style="display:none">设置：图片、放大、视频和音乐后端以四个紧凑行显示，各自打开选择页面。复制技能前可预览改动，名称冲突时保留两份副本</li>
+      </ul>
+      <strong class="en-text" style="font-size:13px; color:var(--accent); margin-top:8px;">Improvements</strong>
+      <strong class="zh-text" style="display:none; font-size:13px; color:var(--accent); margin-top:8px;">优化改进</strong>
+      <ul>
+        <li class="en-text">Cleaner token-usage charts, Mermaid diagrams rendering offline, folder icons that preview their contents, one consistent audio mini player, a clear notice for oversized attachments, an offline browser terminal, and web map points that line up with the base map</li>
+        <li class="zh-text" style="display:none">Token 用量图表更清晰、Mermaid 图表离线渲染、文件夹图标可预览内容、统一的音频迷你播放器、超大附件有明确提示、浏览器终端可离线使用，网页地图点与底图对齐</li>
+      </ul>
+      <strong class="en-text" style="font-size:13px; color:var(--accent); margin-top:8px;">Fixes</strong>
+      <strong class="zh-text" style="display:none; font-size:13px; color:var(--accent); margin-top:8px;">问题修复</strong>
+      <ul>
+        <li class="en-text">Conversation search no longer freezes the app; search jumps no longer spin forever and the banner is readable; Excel files show their real text; inline HTML previews no longer open blank. Terminal select, copy and paste use a bar that adapts to your language, selections stay in place while output streams, and iPad external-keyboard fixes cover keyboard overlap, menus, Wubi input and automatic focus, with labels no longer truncated. Device sync handles special characters in names, empty files no longer conflict, and desktop sync no longer stalls. Health gets more data types and daily breakdowns, VPN detection shows a one-time notice that can be turned off, and the global map opens correctly from the widget and links</li>
+        <li class="zh-text" style="display:none">对话搜索不再卡死；搜索跳转不再一直转圈，横幅可读；Excel 文件显示真实文本；内嵌 HTML 预览不再空白。终端的选择、复制、粘贴栏随语言适配，输出流式刷新时选区保持不动；修复 iPad 外接键盘的重叠、菜单、五笔输入与自动聚焦问题，标签不再被截断。设备同步支持名称中的特殊字符、空文件不再冲突、桌面端同步不再卡住。健康数据支持更多类型并新增每日汇总；VPN 检测弹出的一次性提示可关闭；全局地图可从小组件和链接正确打开</li>
+      </ul>
+    </div>
+
+    <div class="faq-item">
+      <strong class="en-text">v1.1.9 — Nov 28, 2026</strong>
+      <strong class="zh-text" style="display:none">v1.1.9 — 2026年11月28日</strong>
+      <strong class="en-text" style="font-size:13px; color:var(--accent); margin-top:8px;">New Features</strong>
+      <strong class="zh-text" style="display:none; font-size:13px; color:var(--accent); margin-top:8px;">新功能</strong>
+      <ul>
+        <li class="en-text">Voice input and shortcuts in the terminal — speak and your words appear as you talk, send with a tap, with F3, Enter and a keyboard toggle on the floating panel plus shortcuts to clear, scroll and interrupt</li>
+        <li class="zh-text" style="display:none">终端支持语音输入与快捷键——说话时文字随打随出、点按发送，浮动面板提供 F3、Enter 和键盘开关，并有清屏、滚动和中断快捷键</li>
+        <li class="en-text">Rotate a terminal session 90° so long output fits the wide screen. Leave a terminal and come back: the connection is kept and what was printed while you were away is still there</li>
+        <li class="zh-text" style="display:none">终端会话可旋转 90°，让长输出适配宽屏。离开终端再回来，连接保持，离开期间打印的内容仍在</li>
+        <li class="en-text">Label servers with preset or your own tags, filter the host list by tag, and mention a tag in a conversation to reach the right machine</li>
+        <li class="zh-text" style="display:none">可为服务器添加预设或自定义标签，按标签筛选主机列表，并在对话中提及标签直达对应机器</li>
+        <li class="en-text">Attach a photo to a saved map location, view it full screen, and show photo notes only. Long-press anywhere on the map for that place's weather, with travel advice that also uses pressure and altitude</li>
+        <li class="zh-text" style="display:none">为保存的地图位置附加照片并全屏查看，也可只显示照片备注。长按地图任意位置查看该地天气，出行建议还会参考气压和海拔</li>
+        <li class="en-text">GPX import and export with exact waypoint and track selection (full unlock); pin HTML pages as home-screen mini apps (full unlock); widget shortcuts to the map, sessions and gallery</li>
+        <li class="zh-text" style="display:none">GPX 导入导出支持精确选择路点与轨迹（完整解锁）；可将 HTML 页面固定为主屏幕小程序（完整解锁）；小组件可快捷进入地图、会话和画廊</li>
+        <li class="en-text">Pages opened in the app can now load real data, so demos and dashboards work instead of showing empty frames</li>
+        <li class="zh-text" style="display:none">应用内打开的页面现在可以加载真实数据，演示和仪表盘不再显示空白框架</li>
+      </ul>
+      <strong class="en-text" style="font-size:13px; color:var(--accent); margin-top:8px;">Improvements</strong>
+      <strong class="zh-text" style="display:none; font-size:13px; color:var(--accent); margin-top:8px;">优化改进</strong>
+      <ul>
+        <li class="en-text">The global map opens at once and fills in while it scans, with a progress pill and a "show all pins" action; large route files open much faster, stay visible at every zoom and follow the China coordinate setting. Map notes get a custom card with the photo, and the current-location marker stays above pins</li>
+        <li class="zh-text" style="display:none">全局地图立即打开并在扫描时逐步填充，带进度提示和“显示全部图钉”操作；大路线文件打开快得多，在各缩放级别保持可见，并遵循中国坐标设置。地图备注使用带照片的自定义卡片，当前位置标记始终显示在图钉上方</li>
+        <li class="en-text">The HTML gallery sorts by name, size or last modified, handles .htm files like .html, and picks mini apps from a panel with large thumbnails</li>
+        <li class="zh-text" style="display:none">HTML 画廊可按名称、大小或修改时间排序，.htm 与 .html 同样处理，并通过带大缩略图的面板选择小程序</li>
+        <li class="en-text">All eleven screensaver transitions are available with faster switching, and the app overall starts quicker, scrolls smoother and shows previews earlier — small on-device models no longer advertise tool support by default</li>
+        <li class="zh-text" style="display:none">11 种屏保过渡全部可用、切换更快；应用整体启动更快、滚动更顺、预览更早显示——小型设备端模型默认不再声明支持工具</li>
+      </ul>
+      <strong class="en-text" style="font-size:13px; color:var(--accent); margin-top:8px;">Fixes</strong>
+      <strong class="zh-text" style="display:none; font-size:13px; color:var(--accent); margin-top:8px;">问题修复</strong>
+      <ul>
+        <li class="en-text">The chat input no longer stays tall after being grown — an empty box is one line. Conversation-list buttons stay in the corner instead of jumping to mid-screen after returning from the background</li>
+        <li class="zh-text" style="display:none">聊天输入框被拉高后不再一直保持高个子——空输入框恢复为一行。对话列表按钮在从后台返回后留在角落，不再跳到屏幕中部</li>
+        <li class="en-text">On iOS 16 there is no "requires iOS 17" alert on every launch, icons are back on the trace button and three other screens, QR-code and photo import for model profiles works, and the HTML gallery and file previews no longer freeze or open blank</li>
+        <li class="zh-text" style="display:none">在 iOS 16 上，每次启动不再弹出“需要 iOS 17”提示；轨迹按钮及其他三个界面图标恢复；模型配置的二维码与照片导入可用；HTML 画廊和文件预览不再卡死或打开空白</li>
+        <li class="en-text">The welcome screen no longer flashes when conversations exist, web pages that load data work again, and AI providers over plain HTTP connect again</li>
+        <li class="zh-text" style="display:none">已有对话时欢迎页不再闪现；能加载数据的网页恢复正常；通过普通 HTTP 的 AI 提供商可以重新连接</li>
+        <li class="en-text">The code tool no longer crashes on dates, infinite values or self-referencing objects</li>
+        <li class="zh-text" style="display:none">代码工具不再因日期、无穷值或自引用对象崩溃</li>
+        <li class="en-text">Terminal fixes cover stray characters after reconnecting, a repeating prompt, an inert scroll wheel in full-screen apps, one-shot voice input, the iPad keyboard toggle and landscape white bands, plus steady remote-file placeholders and no toolbar icon jitter</li>
+        <li class="zh-text" style="display:none">终端修复包括重连后的乱码字符、重复提示符、全屏应用中滚轮失效、一次性语音输入、iPad 键盘开关和横屏白边；远程文件列表占位高度稳定，工具栏图标不再抖动</li>
+      </ul>
+    </div>
+
+    <div class="faq-item">
+      <strong class="en-text">v1.1.8 — Nov 8, 2026</strong>
+      <strong class="zh-text" style="display:none">v1.1.8 — 2026年11月8日</strong>
+      <strong class="en-text" style="font-size:13px; color:var(--accent); margin-top:8px;">New Features</strong>
+      <strong class="zh-text" style="display:none; font-size:13px; color:var(--accent); margin-top:8px;">新功能</strong>
+      <ul>
+        <li class="en-text">Remote servers: in Settings, add your own servers — generate a key in the app, use an existing one, or sign in with a password — then test the connection and open a live terminal session. Sessions keep running on the server after you disconnect and can be reconnected from the app</li>
+        <li class="zh-text" style="display:none">远程服务器：在设置中添加自己的服务器——可在应用内生成密钥、使用已有密钥或通过密码登录——然后测试连接并打开实时终端会话。断开后会话继续在服务器上运行，可随时从应用重新连接</li>
+        <li class="en-text">The assistant can run commands on your servers and read the results in the same session; each result card has a button to jump into the live terminal and take over</li>
+        <li class="zh-text" style="display:none">AI 可在同一会话中在您的服务器上执行命令并读取结果；每张结果卡片都有按钮可跳入实时终端接管</li>
+        <li class="en-text">Browse folders on a connected server with sorting, hidden-file toggling, and preview without downloading. Close a session by swiping, or long-press a host to close all of its sessions; only live sessions are listed, each with a screen preview and a total-count badge</li>
+        <li class="zh-text" style="display:none">可浏览已连接服务器的文件夹，支持排序、隐藏文件切换和免下载预览。滑动可关闭单个会话，长按主机可关闭其全部会话；只列出活跃会话，每个都带屏幕预览和总数徽标</li>
+        <li class="en-text">A much wider set of terminal themes saved per server, correct prompt symbols and icons, adjustable remembered font size, and a web terminal console with multiple panes, selectable layouts, fullscreen and zoom modes in every language</li>
+        <li class="zh-text" style="display:none">更多终端主题可按服务器保存，提示符与图标正确显示，记住可调节的字号，网页终端控制台支持多窗格、可选布局、全屏和缩放，并提供所有语言</li>
+        <li class="en-text">Saved map locations can be picked from the attachment menu, with the map framing all selected points, pin labels and a distance scale bar</li>
+        <li class="zh-text" style="display:none">可从附件菜单选择已保存的地图位置，地图自动框住所有选中点，显示图钉标签和距离比例尺</li>
+      </ul>
+      <strong class="en-text" style="font-size:13px; color:var(--accent); margin-top:8px;">Improvements</strong>
+      <strong class="zh-text" style="display:none; font-size:13px; color:var(--accent); margin-top:8px;">优化改进</strong>
+      <ul>
+        <li class="en-text">Settings rows share one consistent style, with statistics entries grouped near About. Multiple servers are checked simultaneously so session information appears at once, and input fields follow dark-mode contrast properly, with clearer scroll cues and a cancel button in long menus</li>
+        <li class="zh-text" style="display:none">设置行样式统一，统计条目集中在“关于”附近。多台服务器同时检测，会话信息一次显示；输入框在深色模式下对比度正确，长菜单滚动提示更清晰并带取消按钮</li>
+      </ul>
+      <strong class="en-text" style="font-size:13px; color:var(--accent); margin-top:8px;">Fixes</strong>
+      <strong class="zh-text" style="display:none; font-size:13px; color:var(--accent); margin-top:8px;">问题修复</strong>
+      <ul>
+        <li class="en-text">Commands no longer wait for the full timeout when shell output is messy — results return as soon as the command finishes. Server status is remembered so connections are not recreated on every launch, host and public keys persist through editing and reconnecting, the remote server and permissions entries in Settings open when tapped, and the terminal fills the full window on iPad with session names matching across all entry points</li>
+        <li class="zh-text" style="display:none">当 shell 输出混乱时，命令不再等待整个超时——命令一完成就返回结果。服务器状态会被记住，不必每次启动都重建连接；主机和公钥在编辑与重连后保留；设置中的远程服务器和权限条目点按可打开；iPad 上终端填满窗口，各入口的会话名称一致</li>
+      </ul>
+    </div>
+
+    <div class="faq-item">
+      <strong class="en-text">v1.1.7 — Nov 2, 2026</strong>
+      <strong class="zh-text" style="display:none">v1.1.7 — 2026年11月2日</strong>
+      <strong class="en-text" style="font-size:13px; color:var(--accent); margin-top:8px;">New Features</strong>
+      <strong class="zh-text" style="display:none; font-size:13px; color:var(--accent); margin-top:8px;">新功能</strong>
+      <ul>
+        <li class="en-text">Health insights expanded with more health and fitness data types and a daily breakdown view</li>
+        <li class="zh-text" style="display:none">健康洞察扩展：支持更多健康和健身数据类型，并新增按天汇总视图</li>
+        <li class="en-text">Web management Map Notes — add, edit and delete your saved waypoints from the computer, with a preview map tab</li>
+        <li class="zh-text" style="display:none">网页管理新增地图备注——可在电脑上添加、编辑和删除已保存的路点，并带预览地图标签页</li>
+        <li class="en-text">VPN detection: the app now detects an active VPN connection and shows a notice on launch, which can be turned off in settings</li>
+        <li class="zh-text" style="display:none">VPN 检测：应用会检测活跃的 VPN 连接并在启动时提示，可在设置中关闭</li>
+      </ul>
+      <strong class="en-text" style="font-size:13px; color:var(--accent); margin-top:8px;">Improvements</strong>
+      <strong class="zh-text" style="display:none; font-size:13px; color:var(--accent); margin-top:8px;">优化改进</strong>
+      <ul>
+        <li class="en-text">Generation and retry states now survive navigating away, so progress indicators, badges and stop controls stay accurate when you leave and re-enter a conversation</li>
+        <li class="zh-text" style="display:none">生成和重试状态在离开页面后仍保留，进度指示、徽标和停止控件在离开再进入对话时保持准确</li>
+        <li class="en-text">Failed retries report clearly instead of silently rolling back, reading position is restored more reliably when reopening a long conversation, the mini audio player shows the correct source when several are active, large attachments get an explicit notice instead of being silently trimmed, and device sync is faster and more stable — skipping empty files and no longer mishandling special characters in names</li>
+        <li class="zh-text" style="display:none">重试失败会明确提示，不再悄悄回滚；重开长对话时阅读位置恢复更可靠；多个音频同时存在时迷你播放器显示正确来源；大附件会明确提示，不再悄悄裁剪；设备同步更快更稳——跳过空文件，不再错误处理名称中的特殊字符</li>
+      </ul>
+      <strong class="en-text" style="font-size:13px; color:var(--accent); margin-top:8px;">Fixes</strong>
+      <strong class="zh-text" style="display:none; font-size:13px; color:var(--accent); margin-top:8px;">问题修复</strong>
+      <ul>
+        <li class="en-text">Fixed conversation data loss when an older snapshot overwrote newer content, profile name handling for stored settings files, and the input bar and map pin display</li>
+        <li class="zh-text" style="display:none">修复旧快照覆盖新内容导致对话数据丢失、已存设置文件中的配置文件名称处理，以及输入栏和图钉显示</li>
+      </ul>
+    </div>
+
+    <div class="faq-item">
+      <strong class="en-text">v1.1.6 — Oct 2026</strong>
+      <strong class="zh-text" style="display:none">v1.1.6 — 2026年10月</strong>
+      <strong class="en-text" style="font-size:13px; color:var(--accent); margin-top:8px;">New Features</strong>
+      <strong class="zh-text" style="display:none; font-size:13px; color:var(--accent); margin-top:8px;">新功能</strong>
+      <ul>
+        <li class="en-text">Photos attached to unsent drafts are now marked in the media panel, with a drafts-only filter, so you always know whether a picture was sent. Tap a group header in the media panel to jump back to the conversation a photo came from</li>
+        <li class="zh-text" style="display:none">未发送草稿中的照片会在媒体面板中标记，并可只看草稿，随时确认图片是否已发送。点按媒体面板的分组标题可跳回照片所在对话</li>
+        <li class="en-text">Tag chips stay visible on rows while you tag conversations in bulk, and quick-switch profile slots expand to 12 (3 free, 12 unlocked)</li>
+        <li class="zh-text" style="display:none">批量打标签时标签芯片保持可见；快速切换配置槽位扩展到 12 个（3 个免费，12 个解锁）</li>
+        <li class="en-text">Project rows show a skill count, the HTML gallery filters saved pages by project with a count, project conversations gain a trace view, and HomeKit lights accept colour commands with more accessory types supported</li>
+        <li class="zh-text" style="display:none">项目行显示技能数量，HTML 画廊可按项目筛选已保存页面并显示数量，项目对话新增追踪视图，HomeKit 灯具支持颜色指令并支持更多配件类型</li>
+      </ul>
+      <strong class="en-text" style="font-size:13px; color:var(--accent); margin-top:8px;">Improvements</strong>
+      <strong class="zh-text" style="display:none; font-size:13px; color:var(--accent); margin-top:8px;">优化改进</strong>
+      <ul>
+        <li class="en-text">Unified badge styling and consistent toolbar icon sizes throughout the app, a smart home page that opens without waiting on a live read of every accessory, missing translations completed for Hindi, Polish, Swedish and Thai, and a small Home screen widget reduced to a single, predictable New Chat action</li>
+        <li class="zh-text" style="display:none">全应用统一徽标样式与工具栏图标尺寸；智能家居页面无需等待逐个读取配件即可打开；补齐印地语、波兰语、瑞典语和泰语缺失的翻译；小尺寸主屏幕小组件简化为单一且可预期的“新建对话”操作</li>
+      </ul>
+      <strong class="en-text" style="font-size:13px; color:var(--accent); margin-top:8px;">Fixes</strong>
+      <strong class="zh-text" style="display:none; font-size:13px; color:var(--accent); margin-top:8px;">问题修复</strong>
+      <ul>
+        <li class="en-text">On older iPhones running iOS 16, tapping the map, media, trash, settings and view-switcher buttons did nothing while long-press still worked. The input bar could slip under the keyboard while an attachment was waiting to be sent, full-screen image previews could stall on a loading page while paging between conversations, a single tap on the Home screen widget could create two new chats, the global map sometimes drew the wrong route, project views had layout problems, and long conversation lists could leave the app unresponsive</li>
+        <li class="zh-text" style="display:none">在运行 iOS 16 的旧款 iPhone 上，点击地图、媒体、垃圾箱、设置和视图切换按钮无效，但长按仍可用。附件等待发送时输入栏可能滑到键盘下方；全屏图片预览在对话间翻页时可能停留在加载页；主屏幕小组件单击可能新建两个对话；全局地图有时绘制错误路线；项目视图存在布局问题；很长的对话列表可能让应用无响应</li>
+      </ul>
+    </div>
+
+    <div class="faq-item">
+      <strong class="en-text">v1.1.5 — Oct 11, 2026</strong>
+      <strong class="zh-text" style="display:none">v1.1.5 — 2026年10月11日</strong>
+      <strong class="en-text" style="font-size:13px; color:var(--accent); margin-top:8px;">New Features</strong>
+      <strong class="zh-text" style="display:none; font-size:13px; color:var(--accent); margin-top:8px;">新功能</strong>
+      <ul>
+        <li class="en-text">AI image, music and video generation inside conversations, with batch generation, multi-image preview, 2x and 4x upscaling and a draggable side-by-side comparison divider</li>
+        <li class="zh-text" style="display:none">对话内支持 AI 图片、音乐和视频生成，带批量生成、多图预览、2 倍和 4 倍放大，以及可拖动的并排对比分隔条</li>
+        <li class="en-text">Audio asset gallery, image screensaver, HomeKit accessory control, map waypoints saved from the location button, tag-based media browsing with pinned tags, and search results that jump to the matching text</li>
+        <li class="zh-text" style="display:none">新增音频素材画廊、图片屏保、HomeKit 配件控制、通过定位按钮保存地图路点、带固定标签的按标签浏览媒体，以及可跳转到匹配文本的搜索结果</li>
+      </ul>
+      <strong class="en-text" style="font-size:13px; color:var(--accent); margin-top:8px;">Improvements</strong>
+      <strong class="zh-text" style="display:none; font-size:13px; color:var(--accent); margin-top:8px;">优化改进</strong>
+      <ul>
+        <li class="en-text">Faster gallery loading and scrolling, faster app launch, device sync with project file upload, privacy mode with password unlock, better keyboard clearance and dark-mode display in the input bar, smoother fork navigation, and reading-position restoration for long conversations</li>
+        <li class="zh-text" style="display:none">画廊加载与滚动更快，应用启动更快；设备同步支持项目文件上传；隐私模式支持密码解锁；输入栏的键盘避让和深色模式显示更好；分叉对话导航更顺畅；长对话支持阅读位置恢复</li>
+      </ul>
+      <strong class="en-text" style="font-size:13px; color:var(--accent); margin-top:8px;">Fixes</strong>
+      <strong class="zh-text" style="display:none; font-size:13px; color:var(--accent); margin-top:8px;">问题修复</strong>
+      <ul>
+        <li class="en-text">Multi-image preview page, fullscreen image preview, audio replay and seek, video background audio and picture-in-picture handoff, gallery crash and stale badge count, HomeKit outlet switching, privacy wall switching, URL scheme and widget file handling, and multi-modal content decoding</li>
+        <li class="zh-text" style="display:none">修复多图预览页、全屏图片预览、音频重播与进度拖动、视频后台音频与画中画切换、画廊崩溃和徽标计数不更新、HomeKit 插座切换、隐私墙切换、URL scheme 和小组件文件处理，以及多模态内容解码</li>
+      </ul>
+    </div>
+
+    <!-- v1.1.4 was never released -->
+    <div class="faq-item">
+      <strong class="en-text">v1.1.3 — Oct 7, 2026</strong>
+      <strong class="zh-text" style="display:none">v1.1.3 — 2026年10月7日</strong>
+      <strong class="en-text" style="font-size:13px; color:var(--accent); margin-top:8px;">New Features</strong>
+      <strong class="zh-text" style="display:none; font-size:13px; color:var(--accent); margin-top:8px;">新功能</strong>
+      <ul>
+        <li class="en-text">Live Activity — real-time streaming state on the Dynamic Island, so an ongoing response is visible at a glance. Apple Pencil drawing canvas inside conversations, AI travel advice based on destination and weather, a full conversation trace view, automatic chat drafts, drag-to-reorder quick-switch profile slots, and OCR box extraction for individual text boxes from scanned documents</li>
+        <li class="zh-text" style="display:none">实时活动——灵动岛显示实时流式生成状态，进行中的回复一目了然。对话内支持 Apple Pencil 画板、基于目的地和天气的 AI 出行建议、完整对话追踪视图、自动保存聊天草稿、可拖动排序的快速切换配置槽位，以及从扫描文档中按文本框提取 OCR 内容</li>
+      </ul>
+      <strong class="en-text" style="font-size:13px; color:var(--accent); margin-top:8px;">Enhanced Analytics</strong>
+      <strong class="zh-text" style="display:none; font-size:13px; color:var(--accent); margin-top:8px;">增强的数据分析</strong>
+      <ul>
+        <li class="en-text">Daily token usage timeline, cache hit rate trend, and token counts that reflect cache hits and misses accurately</li>
+        <li class="zh-text" style="display:none">每日 Token 用量时间线、缓存命中率趋势，准确统计缓存命中与未命中的 Token 数</li>
+      </ul>
+      <strong class="en-text" style="font-size:13px; color:var(--accent); margin-top:8px;">Improved Experience</strong>
+      <strong class="zh-text" style="display:none; font-size:13px; color:var(--accent); margin-top:8px;">体验改进</strong>
+      <ul>
+        <li class="en-text">Sync progress bar with clear visual feedback, faster global map loading with smarter caching and fresher GPS data, a new app background pattern, and open source license information in-app</li>
+        <li class="zh-text" style="display:none">带清晰进度反馈的同步进度条、通过更智能的缓存和更新鲜的 GPS 数据加速全局地图加载、新的应用背景图案，以及应用内开源许可证信息</li>
+      </ul>
+      <strong class="en-text" style="font-size:13px; color:var(--accent); margin-top:8px;">Fixes</strong>
+      <strong class="zh-text" style="display:none; font-size:13px; color:var(--accent); margin-top:8px;">问题修复</strong>
+      <ul>
+        <li class="en-text">Parallel chat sessions interfering with each other, quick-switch profile selection persisting across restarts, iPad token stats sheet sizing, consistent spacing across settings sections, and the trash long-press gesture to empty all items</li>
+        <li class="zh-text" style="display:none">并行聊天会话相互干扰、快速切换配置选择在重启后保持、iPad Token 统计面板尺寸、各设置分区间距统一，以及垃圾桶长按清空全部条目</li>
+      </ul>
+    </div>
 
     <div class="faq-item">
       <strong class="en-text">v1.1.2 — Aug 22, 2026</strong>
@@ -612,7 +841,7 @@
     <p class="zh-text" style="display:none">两种方式：自带密钥使用云端模型，或完全在设备上运行模型——无需密钥、无需联网。如需云端模型，常见提供商：</p>
     <ul>
       <li><a href="https://openrouter.ai/keys" target="_blank">OpenRouter</a> — access Claude, Gemini, DeepSeek, and 200+ models</li>
-      <li><a href="https://platform.openai.com/api-keys" target="_blank">OpenAI</a> — GPT-4o, GPT-4o Mini</li>
+      <li><a href="https://platform.openai.com/api-keys" target="_blank">OpenAI</a> — GPT models, including mini and reasoning variants</li>
       <li>Any OpenAI-compatible provider or local LLM endpoint</li>
       <li class="en-text">On-device models — no key, no internet, fully private</li>
       <li class="zh-text" style="display:none">设备端模型——无需密钥、无需联网、完全私密</li>
@@ -686,15 +915,15 @@
     <div class="faq-item">
       <strong class="en-text">Where is my data stored?</strong>
       <strong class="zh-text" style="display:none">数据存储在哪里？</strong>
-      <p class="en-text">Everything stays on your device. Chats are saved as individual files you can browse, back up, or transfer through the Files app. No data is sent to any server except your chosen API provider — and with on-device models, nothing leaves your phone at all.</p>
-      <p class="zh-text" style="display:none">所有数据都保存在您的设备上。聊天记录以独立文件存储，您可以通过"文件"应用浏览、备份或传输。除了您选择的 API 提供商外，不会向任何服务器发送数据——使用设备端模型时，数据完全不离开您的手机。</p>
+      <p class="en-text">Everything stays on your device. Chats are saved as individual files you can browse, back up, or transfer through the Files app. No data is sent to us. Requests go only to the services a feature needs: your chosen API provider when you send a message, the servers you configure for remote-terminal features, and the map, weather, web-search or webpage services a tool accesses. With on-device models, the model itself runs without a network request.</p>
+      <p class="zh-text" style="display:none">所有数据都保存在您的设备上。聊天记录以独立文件存储，您可以通过"文件"应用浏览、备份或传输。我们不会收到任何数据。请求只会发送给功能所需的相应服务：您发送消息时选择的 API 提供商、远程终端功能中您配置的服务器，以及工具所访问的地图、天气、网页搜索或网页服务。使用设备端模型时，模型本身无需联网即可运行。</p>
     </div>
 
     <div class="faq-item">
       <strong class="en-text">What models are supported?</strong>
       <strong class="zh-text" style="display:none">支持哪些模型？</strong>
-      <p class="en-text">Any model available through your API provider. With OpenRouter you get 200+ models: GPT-4o, Claude 3.5/3.7, Gemini 2.0, DeepSeek V3/R1, Qwen, GLM, Groq, Mistral, Llama 3, and more. You can also run your own on-device models — no provider, no key, fully offline.</p>
-      <p class="zh-text" style="display:none">您的 API 提供商提供的任何模型。使用 OpenRouter 可获取 200+ 模型：GPT-4o、Claude 3.5/3.7、Gemini 2.0、DeepSeek V3/R1、Qwen、GLM、Groq、Mistral、Llama 3 等。您也可以运行自己的设备端模型——无需提供商、无需密钥、完全离线。</p>
+      <p class="en-text">Any model available through your API provider. With OpenRouter you get 200+ models — including models from Anthropic, OpenAI, Google, DeepSeek, Qwen, Zhipu AI, Meta, Mistral and more; use the model browser filters to find one with the capabilities you need. You can also run your own on-device models — no provider, no key, fully offline.</p>
+      <p class="zh-text" style="display:none">您的 API 提供商提供的任何模型。使用 OpenRouter 可获取 200+ 模型——包括 Anthropic、OpenAI、Google、DeepSeek、Qwen、智谱 AI、Meta、Mistral 等提供商的模型；可用模型浏览器筛选出所需能力的模型。您也可以运行自己的设备端模型——无需提供商、无需密钥、完全离线。</p>
     </div>
 
     <div class="faq-item">
